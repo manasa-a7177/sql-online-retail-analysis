@@ -21,4 +21,3 @@ SQL | Joins | Aggregations | Date Functions | Data Cleaning
 ### 🏆 Outcome
 Demonstrated SQL querying, data cleaning, and analytical reporting skills for retail business intelligence.
 
-![SQL Output Screenshot](link-to-your-screenshot)
